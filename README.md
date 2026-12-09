@@ -50,4 +50,14 @@
 
 Проверка мониторинга Prometheus+Grafana  
 <img width="843" height="173" alt="Снимок15" src="https://github.com/user-attachments/assets/730d8f8c-5cdf-47c7-b172-5ed57dfe2fad" />
+<img width="1449" height="850" alt="Снимок17" src="https://github.com/user-attachments/assets/71735f21-456a-4319-9427-555aa51d14ce" />
 
+Добавляем мониторинг нашего Flask-приложения (и не только)  
+Добавляем в compose.yaml описание нового контейнера– blackbox  
+
+Пересобираем стек мониторинга  
+Проверка экспортера  
+<img width="1772" height="861" alt="Снимок21" src="https://github.com/user-attachments/assets/30faea69-c704-4e1f-9de3-42d474675a2a" />
+
+Создаем дашборд  
+<img width="1390" height="854" alt="Снимок20" src="https://github.com/user-attachments/assets/70226e1e-ac51-442c-b62b-8e12ddb8d9f8" />
